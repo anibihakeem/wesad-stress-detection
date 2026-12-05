@@ -135,18 +135,8 @@ wesad-stress-detection/
 - **Only 15 people.** Results vary between individuals, and a larger, more diverse group is needed before real-world use.
 - **No tuning.** The models and the CNN use reasonable default settings and a single run; tuning might change the exact scores.
 
-## Next steps
-
-- Combine **activity recognition** (what the person is doing) with physiological signals (how their body is responding), so the system can tell physical effort from stress.
-- Test on data recorded during **everyday activities**, outside the lab.
-- Explore **personalisation:** adapting the model to a new user with a few minutes of their own data.
-
 ---
 
 ## Reference
 
 Schmidt, P., Reiss, A., Duerichen, R., Marberger, C. and Van Laerhoven, K. (2018). Introducing WESAD, a multimodal dataset for wearable stress and affect detection. *Proceedings of the 20th ACM International Conference on Multimodal Interaction (ICMI)*, 400–408.
-
-## Author
-
-Hakeem Adedeji Anibi, MSc Data Science, University of Naples Federico II. [GitHub](https://github.com/anibihakeem)
