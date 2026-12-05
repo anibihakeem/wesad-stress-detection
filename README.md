@@ -4,7 +4,7 @@ Stress affects health, wellbeing and performance, and wrist wearables such as sm
 
 This project uses the public **WESAD** dataset to build a wrist-based stress detector and test it the honest way: **always on a person the model has never seen**.
 
-**Live dashboard:** *add your Streamlit link here after deploying*
+**Live dashboard:** 
 
 ![Person explorer: body signals and the model's stress prediction for one held-out participant](images/person_explorer.png)
 
