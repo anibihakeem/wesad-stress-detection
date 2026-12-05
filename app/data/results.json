@@ -1,0 +1,250 @@
+{
+  "best_model": "Gradient boosting",
+  "n_windows": 6102,
+  "n_people": 15,
+  "validation": [
+    {
+      "model": "Logistic regression",
+      "Random split (people mixed)": 0.9875076084565731,
+      "Unseen people (LOSO)": 0.9305644126478417
+    },
+    {
+      "model": "Random forest",
+      "Random split (people mixed)": 0.9976480642847012,
+      "Unseen people (LOSO)": 0.9314316444122197
+    },
+    {
+      "model": "Gradient boosting",
+      "Random split (people mixed)": 0.9988236586875177,
+      "Unseen people (LOSO)": 0.947512964008681
+    }
+  ],
+  "sensor_sets": [
+    {
+      "task": "binary",
+      "sensors": "wrist",
+      "model": "Logistic regression",
+      "macro_f1": 0.9305644126478417,
+      "balanced_acc": 0.9340583775280639
+    },
+    {
+      "task": "binary",
+      "sensors": "wrist",
+      "model": "Random forest",
+      "macro_f1": 0.9314316444122197,
+      "balanced_acc": 0.9153805373539453
+    },
+    {
+      "task": "binary",
+      "sensors": "wrist",
+      "model": "Gradient boosting",
+      "macro_f1": 0.947512964008681,
+      "balanced_acc": 0.9430411372456031
+    },
+    {
+      "task": "binary",
+      "sensors": "chest",
+      "model": "Logistic regression",
+      "macro_f1": 0.9282853368925605,
+      "balanced_acc": 0.9297150524264208
+    },
+    {
+      "task": "binary",
+      "sensors": "chest",
+      "model": "Random forest",
+      "macro_f1": 0.9231205802596284,
+      "balanced_acc": 0.9176925434766264
+    },
+    {
+      "task": "binary",
+      "sensors": "chest",
+      "model": "Gradient boosting",
+      "macro_f1": 0.9196805347730125,
+      "balanced_acc": 0.9220838707065566
+    },
+    {
+      "task": "binary",
+      "sensors": "wrist + chest",
+      "model": "Logistic regression",
+      "macro_f1": 0.9549985457580115,
+      "balanced_acc": 0.9620229908988736
+    },
+    {
+      "task": "binary",
+      "sensors": "wrist + chest",
+      "model": "Random forest",
+      "macro_f1": 0.9512379591306446,
+      "balanced_acc": 0.9499482386688952
+    },
+    {
+      "task": "binary",
+      "sensors": "wrist + chest",
+      "model": "Gradient boosting",
+      "macro_f1": 0.8993297807408798,
+      "balanced_acc": 0.8936469472381425
+    },
+    {
+      "task": "three_class",
+      "sensors": "wrist",
+      "model": "Logistic regression",
+      "macro_f1": 0.7105747788411126,
+      "balanced_acc": 0.732826369484978
+    },
+    {
+      "task": "three_class",
+      "sensors": "wrist",
+      "model": "Random forest",
+      "macro_f1": 0.6786735528738138,
+      "balanced_acc": 0.6633697781300743
+    },
+    {
+      "task": "three_class",
+      "sensors": "wrist",
+      "model": "Gradient boosting",
+      "macro_f1": 0.7141220347167234,
+      "balanced_acc": 0.6985663301569213
+    },
+    {
+      "task": "three_class",
+      "sensors": "chest",
+      "model": "Logistic regression",
+      "macro_f1": 0.7616120427174153,
+      "balanced_acc": 0.7687233126967651
+    },
+    {
+      "task": "three_class",
+      "sensors": "chest",
+      "model": "Random forest",
+      "macro_f1": 0.8354401054078912,
+      "balanced_acc": 0.8189327405142693
+    },
+    {
+      "task": "three_class",
+      "sensors": "chest",
+      "model": "Gradient boosting",
+      "macro_f1": 0.8418694888245372,
+      "balanced_acc": 0.8331364097847879
+    },
+    {
+      "task": "three_class",
+      "sensors": "wrist + chest",
+      "model": "Logistic regression",
+      "macro_f1": 0.8200319576568362,
+      "balanced_acc": 0.8227784005651221
+    },
+    {
+      "task": "three_class",
+      "sensors": "wrist + chest",
+      "model": "Random forest",
+      "macro_f1": 0.7907984115868537,
+      "balanced_acc": 0.7736670377162586
+    },
+    {
+      "task": "three_class",
+      "sensors": "wrist + chest",
+      "model": "Gradient boosting",
+      "macro_f1": 0.767343667390048,
+      "balanced_acc": 0.7554330727330901
+    }
+  ],
+  "ablation": [
+    {
+      "variant": "only temperature",
+      "macro_f1": 0.674603477117097
+    },
+    {
+      "variant": "only motion",
+      "macro_f1": 0.7349258174061841
+    },
+    {
+      "variant": "all but skin conductance",
+      "macro_f1": 0.874467391265396
+    },
+    {
+      "variant": "all but pulse",
+      "macro_f1": 0.8769235288242931
+    },
+    {
+      "variant": "only pulse",
+      "macro_f1": 0.8894744441967453
+    },
+    {
+      "variant": "only skin conductance",
+      "macro_f1": 0.8987085054426788
+    },
+    {
+      "variant": "all but motion",
+      "macro_f1": 0.9441326604122394
+    },
+    {
+      "variant": "all wrist sensors",
+      "macro_f1": 0.947512964008681
+    },
+    {
+      "variant": "all but temperature",
+      "macro_f1": 0.9516328143170674
+    }
+  ],
+  "normalisation": [
+    {
+      "normalisation": "none",
+      "Stress vs non-stress": 0.8780564024440458,
+      "Three classes": 0.6825339589930651
+    },
+    {
+      "normalisation": "per person, no labels",
+      "Stress vs non-stress": 0.947512964008681,
+      "Three classes": 0.7141220347167234
+    },
+    {
+      "normalisation": "per person, calm baseline",
+      "Stress vs non-stress": 0.9327991738333066,
+      "Three classes": 0.8337287399971066
+    }
+  ],
+  "per_person": {
+    "S17": 0.6212893553223389,
+    "S3": 0.8421262989608314,
+    "S15": 0.9215818970075076,
+    "S14": 0.9332265682256182,
+    "S11": 0.9456153279292557,
+    "S2": 0.9722927894774329,
+    "S5": 0.9765024332651827,
+    "S9": 0.9822183098591549,
+    "S10": 0.9835612149044985,
+    "S7": 0.9850884750480482,
+    "S6": 0.9910968791447141,
+    "S16": 0.9941594790655166,
+    "S13": 1.0,
+    "S4": 1.0,
+    "S8": 1.0
+  },
+  "sensor_importance": {
+    "temperature": 0.004279986828099593,
+    "motion": 0.005831997395577683,
+    "pulse": 0.09802410237937027,
+    "skin conductance": 0.3421707753984275
+  },
+  "three_class_macro_f1": 0.7141220347167234,
+  "cnn": {
+    "macro_f1": 0.8511994719511792,
+    "epochs": 15,
+    "per_person": {
+      "S10": 1.0,
+      "S11": 0.7635765408229029,
+      "S13": 0.8499797790459561,
+      "S14": 0.6655127554957776,
+      "S15": 0.9239958972542596,
+      "S16": 0.8702328827971317,
+      "S17": 0.28323628108961707,
+      "S2": 0.9753094255791812,
+      "S3": 0.7034340928380232,
+      "S4": 1.0,
+      "S5": 0.9909423909423909,
+      "S6": 0.9129441361685866,
+      "S7": 0.93964703628274,
+      "S8": 0.9305113406861235,
+      "S9": 1.0
+    }
+  }
+}
